@@ -18,3 +18,13 @@ def nieme_element(n,liste):
         return liste.valeur 
     else:
         return nieme_element(n-1,liste.suivante)
+#assert
+
+#version iteration 
+def nieme-elt(n,liste):
+    for i in range(n):
+        if i==n:
+            return liste_valeur
+        if liste_suivante is None:
+            raise IndexError("indice invalide ")
+        liste=liste_suivante

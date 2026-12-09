@@ -27,8 +27,36 @@ def hauteur_arbre(arbre_binaire):
     else:
         return 1 + max(hauteur_arbre(arbre_binaire.gauche),hauteur_arbre(arbre_binaire.droite))
 
-def nb_feuilles:
+def  nb_feuilles(arbres):
+    if arbres is None:
+        return 0
+    elif arbres.gauche is None and arbres.droite is None:
+        return 1
+    else:
+        return nb_feuilles(arbres.gauche)+ nb_feuilles(arbres.droite)
+
+def liste_valeurs_arbre(arbres):
+    if arbres is None:
+        return 0
+    else:
+        print(arbres.valeur)
+        liste_valeurs_arbre(arbres.gauche)
+        liste_valeurs_arbre(arbres.droite)
+#a faire et ne pas oublier la methode eq 
+def contient(arbres,x):
+    if arbres is None:
+        return False
+    elif arbres.valeur == x :
+        return True 
+    else:
+        return contient(arbres.gauche) or contient(arbres.droite,x)
+def _peigne_gauche(taille):
+    
+#peigne 
 #teste
 print(taille_arbre(arbre_1))
 print(hauteur_arbre(None))
 print(hauteur_arbre(arbre_1))
+print(nb_feuilles(arbre_1))
+print(liste_valeurs_arbre(arbre_1))
+

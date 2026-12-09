@@ -55,7 +55,7 @@ def taille(self):
     while not self.est_vide()
         compteur+=1
         pile_temp.empiler(self.depiler())
-    while not pile_temp.est=vide()
+    while not pile_temp.est_vide()
         self.empiler(pile_temp.depiler(1))
     return compteur 
 
@@ -136,4 +136,4 @@ print(pile_1)
 # 10
 print()
 
-#print(pile_1.depiler()) # Provoque une IndexError'''
+#print(pile_1.depiler()) # Provoque une IndexError

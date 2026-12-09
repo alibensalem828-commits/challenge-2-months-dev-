@@ -37,11 +37,16 @@ def transferer_panier(panier_1,panier_2):
         panier_2.enfiler(element)
     return panier_2
 
-         
+def prix_total(panier):
+    temp=File()
+    total=0
+    while not panier.est_vide():
+        
+    
 
 cafe=Produit(31002,'cafe',2.50,'alimentaire')
 lessive=Produit(85046,'lessive',12.00,'produits menagers')
-sucre=Produit(66715,'sucre',1.20,'alimentaire')
+sucre=Produit(66715,'sucre',1.20,'alimentaire'
 liquide_vaiselle=(11970,'liquide_vaiselle',1.70,"produits menagers")
 
 panier_1=File()
