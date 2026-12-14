@@ -102,10 +102,20 @@ class Bibliotheque:
         self.livres = livres
 
     def total_nb_pages(self):
-        return None
+        total=0
+        for i in self.livres:
+            total+=i.nb_pages
+        return total
+    
 
     def livre_le_plus_long(self):
-        return None
+        max_plus_long=self.livres[0]
+
+        for longeure_livre in self.livres:
+            if max_plus_long.nb_pages<=longeure_livre.nb_pages:
+                max_plus_long=longeure_livre
+
+        return max_plus_long.titre 
 
 bibli_1 = Bibliotheque(livres)
 print(bibli_1.total_nb_pages())
